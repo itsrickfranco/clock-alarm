@@ -1,0 +1,18 @@
+# =============================================================
+# YOUTUBE URL FILE FOR THE ALARM CLOCK
+# =============================================================
+# Add your favorite YouTube URLs here, one per line.
+# Lines starting with # are comments and will be ignored.
+# The program will pick a random URL when the alarm goes off.
+# =============================================================
+ 
+# --- Wake-up music ---
+https://www.youtube.com/watch?v=ZbZSe6N_BXs
+https://www.youtube.com/watch?v=09R8_2nJtjg
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
+https://www.youtube.com/watch?v=fJ9rUzIMcZQ
+https://www.youtube.com/watch?v=hTWKbfoikeg
+ 
+# --- Nature sounds ---
+https://www.youtube.com/watch?v=1ZYbU82GVz4
+https://www.youtube.com/watch?v=q76bMs-NwRk
